@@ -1,0 +1,14 @@
+{
+  "name": "wifi-local-viewer",
+  "version": "1.0.0",
+  "description": "Local-only Windows Wi-Fi information viewer. A small Node.js helper runs netsh and serves the dashboard on 127.0.0.1.",
+  "main": "local-helper.js",
+  "scripts": {
+    "start": "node local-helper.js",
+    "start:no-open": "node local-helper.js --no-open"
+  },
+  "engines": { "node": ">=18" },
+  "os": ["win32"],
+  "license": "MIT",
+  "private": true
+}
